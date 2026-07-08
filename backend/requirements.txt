@@ -15,7 +15,7 @@ MarkupSafe==3.0.2
 packaging==25.0
 pycparser==2.22
 PyMySQL==1.1.1
-pytest==8.3.5
+pytest==9.1.1
 pytz==2025.2
 SQLAlchemy==2.0.41
 typing_extensions==4.16.0
