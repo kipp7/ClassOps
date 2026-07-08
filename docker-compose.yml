@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "5200:5200"
+    environment:
+      SECRET_KEY: change-me-for-local-compose
+      DATABASE_URL: sqlite:////data/classapp.sqlite3
+      UPLOAD_FOLDER: /data/uploads
+      CORS_ORIGINS: "*"
+      FLASK_DEBUG: "false"
+      AUTO_CREATE_TABLES: "true"
+    volumes:
+      - classapp-data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5200/health', timeout=5).read()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  classapp-data:
