@@ -16,7 +16,7 @@ RUN mkdir -p /data/uploads
 ENV HOST=0.0.0.0
 ENV PORT=5200
 ENV FLASK_DEBUG=false
-ENV DATABASE_URL=sqlite:////data/classapp.sqlite3
+ENV DATABASE_URL=sqlite:////data/classops.sqlite3
 ENV UPLOAD_FOLDER=/data/uploads
 
 EXPOSE 5200

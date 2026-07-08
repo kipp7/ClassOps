@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in improving ClassApp.
+Thanks for your interest in improving ClassOps.
 
 ## Development Workflow
 

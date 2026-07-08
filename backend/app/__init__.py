@@ -33,7 +33,7 @@ def create_app():
 
     @app.get('/health')
     def health_check():
-        return jsonify({'service': 'classapp', 'status': 'ok'})
+        return jsonify({'service': 'classops', 'status': 'ok'})
 
     @app.cli.command('init-db')
     def init_db_command():

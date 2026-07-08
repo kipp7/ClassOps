@@ -1,51 +1,17 @@
 # Public Release Guide
 
-This repository is professionally prepared for public review, but the original
-`main` history previously contained development credentials. Do not switch the
-existing repository to public visibility until one of the safe release paths
-below is completed.
+This repository was created from the clean public-ready release branch of the original private development repository.
 
-## Current State
+## Release State
 
-- `main` contains the full project history and the professionalization commit.
-- `codex/public-ready-clean` is an orphan branch with a single clean public-ready
-  commit and no historical credential matches from the release audit.
-- The repository is still private.
+- This public repository starts from a single clean release commit.
+- Historical private development commits are intentionally excluded.
+- Runtime secrets and environment-specific settings are not committed.
 
-## Recommended Release Paths
+## Maintainer Checklist
 
-### Option A: New Public Repository
-
-Use this when you want the safest public launch with no risk of exposing private
-history.
-
-1. Create a new GitHub repository, for example `ClassApp`.
-2. Push `codex/public-ready-clean` to that repository as `main`.
-3. Keep the original private repository as the development archive.
-4. Rotate any credentials that appeared in the old private history.
-5. Make the new repository public.
-
-### Option B: Rewrite This Repository
-
-Use this only if you want the existing GitHub repository URL to become public.
-
-1. Rotate all previously committed credentials.
-2. Replace `main` with the clean branch:
-
-   ```bash
-   git checkout codex/public-ready-clean
-   git branch -M main
-   git push origin main --force-with-lease
-   ```
-
-3. Confirm that only the clean root commit remains in public history.
-4. Make the repository public from GitHub settings.
-
-## Final Safety Checklist
-
-- Real database passwords have been rotated.
-- Mail app passwords have been revoked and recreated.
-- The Flask `SECRET_KEY` has been replaced in production.
-- No `.env`, uploads, logs, virtual environments, or editor swap files are tracked.
-- CI passes on the public release branch.
-- Repository description, topics, license, README, and docs are visible and accurate.
+- Rotate any credentials that appeared in the old private development history.
+- Keep `.env`, uploads, logs, virtual environments, and editor swap files out of Git.
+- Use `backend/.env.example` as the configuration template.
+- Keep CI passing before merging pull requests.
+- Review `SECURITY.md` before accepting vulnerability reports.

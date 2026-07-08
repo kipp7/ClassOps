@@ -9,7 +9,7 @@ Install Python 3.10+, MySQL or MariaDB, and a process manager such as systemd, S
 ## 2. Install Dependencies
 
 ```bash
-cd Classapp/backend
+cd ClassOps/backend
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -23,7 +23,7 @@ Create `backend/.env` from `backend/.env.example` and set production values:
 ```env
 SECRET_KEY=<generate-a-long-random-secret>
 DATABASE_URL=<sqlalchemy-database-url>
-UPLOAD_FOLDER=/var/lib/classapp/uploads
+UPLOAD_FOLDER=/var/lib/classops/uploads
 MAIL_USERNAME=your-mail-account
 MAIL_PASSWORD=<mail-provider-app-password>
 MAIL_DEFAULT_SENDER=your-mail-account
@@ -66,7 +66,7 @@ curl http://localhost:5200/health
 Expected response:
 
 ```json
-{"service":"classapp","status":"ok"}
+{"service":"classops","status":"ok"}
 ```
 
 ## 8. Production Checklist

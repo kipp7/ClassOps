@@ -83,7 +83,7 @@ def test_health_check(client):
     response = client.get("/health")
 
     assert response.status_code == 200
-    assert response.get_json() == {"service": "classapp", "status": "ok"}
+    assert response.get_json() == {"service": "classops", "status": "ok"}
 
 
 def test_init_db_cli(app):

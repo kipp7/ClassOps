@@ -16,7 +16,7 @@ The maintainer will review the report and coordinate a fix before public disclos
 
 ## Secrets and Credentials
 
-ClassApp uses environment variables for runtime secrets. Do not commit:
+ClassOps uses environment variables for runtime secrets. Do not commit:
 
 - `.env` files
 - Database passwords

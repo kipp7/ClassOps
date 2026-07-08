@@ -13,7 +13,7 @@ run:
 	cd backend && $(PYTHON) app.py
 
 docker-build:
-	docker build -t classapp .
+	docker build -t classops .
 
 docker-run:
 	docker compose up --build

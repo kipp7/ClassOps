@@ -1,13 +1,13 @@
-# ClassApp
+# ClassOps
 
-[![CI](https://github.com/kipp7/Classapp/actions/workflows/ci.yml/badge.svg)](https://github.com/kipp7/Classapp/actions/workflows/ci.yml)
+[![CI](https://github.com/kipp7/ClassOps/actions/workflows/ci.yml/badge.svg)](https://github.com/kipp7/ClassOps/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.x-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-ClassApp is a Flask-based class committee management backend for announcements, activities, attendance leave workflows, course management, enrollment records, file uploads, and password reset email flows.
+ClassOps is a Flask-based class operations management backend for announcements, activities, attendance leave workflows, course management, enrollment records, file uploads, and password reset email flows.
 
-> This repository is being prepared for public release. Runtime secrets and environment-specific settings are intentionally kept outside version control.
+> Runtime secrets and environment-specific settings are intentionally kept outside version control.
 
 ## Features
 
@@ -29,7 +29,7 @@ ClassApp is a Flask-based class committee management backend for announcements, 
 ## Project Structure
 
 ```text
-Class-app/
+ClassOps/
 ├── Dockerfile
 ├── docker-compose.yml
 ├── Makefile
@@ -55,8 +55,8 @@ Class-app/
 ### 1. Clone and enter the project
 
 ```bash
-git clone https://github.com/kipp7/Classapp.git
-cd Classapp/backend
+git clone https://github.com/kipp7/ClassOps.git
+cd ClassOps/backend
 ```
 
 ### 2. Create a virtual environment
@@ -78,14 +78,14 @@ Edit `.env` with your local database credentials, mail account, and secret key:
 
 ```env
 SECRET_KEY=replace-with-a-long-random-secret
-DATABASE_URL=mysql+pymysql://classuser:replace-with-password@localhost/classapp
+DATABASE_URL=mysql+pymysql://classuser:replace-with-password@localhost/classops
 MAIL_USERNAME=your-email@example.com
 MAIL_PASSWORD=replace-with-mail-app-password
 ```
 
 ### 4. Prepare the database
 
-Create a MySQL database named `classapp`, then initialize tables from a Flask shell or a short script:
+Create a MySQL database named `classops`, then initialize tables from a Flask shell or a short script:
 
 ```bash
 python - <<'PY'

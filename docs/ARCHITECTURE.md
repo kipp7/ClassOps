@@ -1,6 +1,6 @@
 # Architecture
 
-ClassApp is a compact Flask backend organized around an application factory and feature-specific blueprints.
+ClassOps is a compact Flask backend organized around an application factory and feature-specific blueprints.
 
 ## Runtime Flow
 

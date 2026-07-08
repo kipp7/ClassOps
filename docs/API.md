@@ -1,6 +1,6 @@
 # API Overview
 
-ClassApp exposes JSON APIs under the `/classapi` prefix.
+ClassOps exposes JSON APIs under the `/classapi` prefix.
 
 ## Health
 

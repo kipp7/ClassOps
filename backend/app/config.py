@@ -10,7 +10,7 @@ class Config:
             SECRET_KEY=os.getenv('SECRET_KEY', 'change-me-in-development'),
             SQLALCHEMY_DATABASE_URI=os.getenv(
                 'DATABASE_URL',
-                'sqlite:///classapp-dev.sqlite3'
+                'sqlite:///classops-dev.sqlite3'
             ),
             SQLALCHEMY_TRACK_MODIFICATIONS=False,
             UPLOAD_FOLDER=os.getenv(
